@@ -47,7 +47,7 @@ h2{font-size:clamp(28px,3.4vw,40px);line-height:1.1;margin:0 0 14px;letter-spaci
 .pk li{margin:4px 0}
 .pk .n{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:10px;background:var(--navy);color:var(--or)}
 .how{background:var(--zone)}
-.cs{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;max-width:820px}
+.cs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .cs article{border:1px solid var(--line);border-radius:12px;padding:28px}
 .cs h3{font-size:21px;line-height:1.25;margin:0 0 16px}
 .cs dl{margin:0}.cs dt{font-weight:700;color:var(--or);font-size:15px;margin-top:14px}.cs dd{margin:4px 0 0;color:var(--mute)}
@@ -160,7 +160,7 @@ footer p{color:#c8d2de;margin:0 0 24px;max-width:32em}
 <div class="pk">
 <article><span class="n"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="6" rx="1"/><rect x="3" y="14" width="18" height="6" rx="1"/><path d="M7 7h.01M7 17h.01"/></svg></span>
 <h3>KOBİ IT ve yedek kontrolü</h3><p>Ağınız, sunucunuz ve yedeğiniz bir arıza gününde sizi kurtarır mı?</p>
-<ul><li>Ağ, sunucu ve UPS durumu</li><li>Yedeklerin gerçekten geri dönüp dönmediği</li><li>Öncelik sırasıyla yapılacaklar listesi</li></ul></article>
+<ul><li>Ağ, sunucu ve yedek güç durumu</li><li>Yedeklerin gerçekten geri dönüp dönmediği</li><li>Öncelik sırasıyla yapılacaklar listesi</li></ul></article>
 <article><span class="n"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h9l3 3v15H6z"/><path d="M9 11h6M9 15h6"/></svg></span>
 <h3>Sipariş, irsaliye ve fatura uyum raporu</h3><p>Siparişle sevk edilen, sevk edilenle faturalanan birbirini tutuyor mu?</p>
 <ul><li>ERP ve e-belge kayıtlarının karşılaştırılması</li><li>Eksik, fazla ve hatalı kalemlerin listesi</li><li>Tekrar etmemesi için süreç önerisi</li></ul></article>
@@ -172,12 +172,32 @@ footer p{color:#c8d2de;margin:0 0 24px;max-width:32em}
 
 <section class="band" id="ornekler" style="padding-top:0"><div class="in">
 <h2>Örnek işler</h2>
-<p class="lead">Gerçek işlerden, firma adı olmadan. Sonunda kendi işletmenizde hemen uygulayabileceğiniz bir not var.</p>
+<p class="lead">Gerçek ve tamamlanmış işlerden, firma adı olmadan. Her birinin sonunda kendi işletmeniz için bir not var.</p>
 <div class="cs">
+<article><h3>Bilgisayara hiç bağlanmayan bir makineden veri almak</h3>
+<dl><dt>Sorun</dt><dd>Paraları küpürlere ayırarak sayan bir makine sonucu yalnız kâğıda basabiliyordu. Ne ağ bağlantısı ne de bir programı vardı; grup sayımları elle deftere yazılıyordu.</dd>
+<dt>Çözüm</dt><dd>Makinenin kâğıda gönderdiği çıktı küçük bir ara cihazla ağa taşındı, yazdığım program bu çıktıyı okuyup her küpürlü sayımı kendiliğinden kayda geçiriyor. Sayımlar artık hangi işe ait olduğuyla birlikte raporlanıyor ve beklenen tutarla kendiliğinden karşılaştırılıyor.</dd>
+<dt>Sizde de olabilir</dt><dd>“Bağlantısı yok” denen birçok makine aslında bir yere veri gönderir; çoğu zaman bu bir yazıcı çıkışıdır. Doğru okunduğunda o makine de işletmenizin verisine katılır.</dd></dl></article>
+<article><h3>Basit bir kart okuyucudan kapsamlı personel takibi</h3>
+<dl><dt>Sorun</dt><dd>Giriş-çıkış kart okuyucusu yalnız saat kaydı tutuyordu. Kayıtlar ayrı bir programda kalıyor, mesai ve izin hesapları elle çıkarılıyordu.</dd>
+<dt>Çözüm</dt><dd>Okuyucudaki kayıtları doğrudan alan bir servis ve şirketin kendi programına yeni ekranlar yazıldı. Giriş-çıkış, mesai, izin, tatil ve çalışma grupları tek yerde; elle yapılan her düzeltme kimin ne zaman yaptığıyla saklanıyor.</dd>
+<dt>Sizde de olabilir</dt><dd>Elinizdeki basit cihazı değiştirmeden ondan çok daha fazlasını alabilirsiniz. Asıl değer cihazda değil, verinin nasıl işlendiğindedir.</dd></dl></article>
 <article><h3>Siparişle fatura neden tutmuyor?</h3>
 <dl><dt>Sorun</dt><dd>Siparişler bir programda, irsaliye ve faturalar başka programdaydı. Eksik ya da fazla kesilen faturalar ancak ay sonunda, elle bulunuyordu.</dd>
 <dt>Çözüm</dt><dd>İki programı sipariş numarası üzerinden eşleştiren bir kontrol kuruldu. Tutmayan kayıtlar her gün tek bir listede çıkıyor, işlem yapılmadan önce uyarı veriyor.</dd>
 <dt>Sizde de olabilir</dt><dd>Her irsaliye ve faturaya sipariş numarasını yazma alışkanlığı edinin. Bu tek alan, iki kaydı yan yana koymayı mümkün kılar; farkı ay sonu yerine oluştuğu gün görürsünüz.</dd></dl></article>
+<article><h3>Sahada alınan sipariş ofiste bir daha yazılmasın</h3>
+<dl><dt>Sorun</dt><dd>Telefondan alınan siparişler ofiste ana programa yeniden yazılıyordu. Bu hem zaman kaybıydı hem de yazım hatalarına yol açıyordu.</dd>
+<dt>Çözüm</dt><dd>Telefondaki siparişleri belirli aralıklarla ana programa aktaran bir servis kuruldu. Sipariş bir kez giriliyor, ofiste yalnız kontrol ediliyor.</dd>
+<dt>Sizde de olabilir</dt><dd>Aynı bilginin iki kez yazıldığı her yer bir hata kaynağıdır. Önce bunları listeleyin; çoğu küçük bir bağlantıyla tek girişe iner.</dd></dl></article>
+<article><h3>Sürekli çöken bilgisayar: sorun yazılımda değildi</h3>
+<dl><dt>Sorun</dt><dd>Bir bilgisayar her seferinde farklı bir hata koduyla mavi ekran verip kapanıyordu. Yazılım sorunu sanılıyordu.</dd>
+<dt>Çözüm</dt><dd>Belirtiler donanımı, özellikle belleği gösteriyordu. Bellekler tek tek denenerek bozuk olan bulundu, sistem dosyaları onarıldı ve sorun çözüldü. Benzer durumlar için adım adım bir teşhis yöntemi de yazıya döküldü.</dd>
+<dt>Sizde de olabilir</dt><dd>Hata kodu her seferinde değişiyorsa önce donanımdan şüphelenin. Bu durumda işletim sistemini yeniden kurmak çoğu zaman yalnız zaman kaybettirir.</dd></dl></article>
+<article><h3>Makine tasarımını telefonda üç boyutlu görmek</h3>
+<dl><dt>Sorun</dt><dd>Makine tasarımları bilgisayardaki çizim programında kalıyordu. Atölyede göstermek ya da karar vermek için çıktı almak veya ekran başına gitmek gerekiyordu.</dd>
+<dt>Çözüm</dt><dd>Tasarımlar şirketin mobil uygulamasına eklendi. Telefondan üç boyutlu döndürülerek incelenebiliyor, tek dokunuşla paylaşılabiliyor.</dd>
+<dt>Sizde de olabilir</dt><dd>Tasarım kararları çoğu zaman sahada verilir. Çizimi sahaya götürmek yanlış anlaşılmaları ve tekrar imalatı azaltır.</dd></dl></article>
 </div>
 </div></section>
 
